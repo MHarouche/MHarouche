@@ -1,4 +1,8 @@
-🌸 ∧,,,∧ 🌸 welcome to my corner of the internet
+```text
+   🌸  ∧,,,∧  🌸
+      (  ̳• · • ̳)
+      /    づ♡   Welcome to my corner
+```
 
 # Hello, I am Mariana 🌸
 
