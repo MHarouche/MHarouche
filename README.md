@@ -1,12 +1,8 @@
-```text
-   🌸  ∧,,,∧  🌸
-      (  ̳• · • ̳)
-      /    づ♡   welcome to my corner of the internet
-```
+🌸 ∧,,,∧ 🌸 welcome to my corner of the internet
 
 # Hello, I am Mariana 🌸
 
-I am a tech professional and automation developer. I build backend and frontend automated flows, internal tools and data dashboards, mostly with JavaScript, Google Apps Script, SQL and APIs, turning messy manual operations into systems that run on their own. Beyond automation, I also develop tools, websites and engines that are useful to me and that I like to make available to people, if a little engine can make someone else's day easier, I want it out in the world. I also build agentic flow orchestrations, sometimes with external orchestrators. I develop automations from scratch, with backends and scripts, mostly in JavaScript, and I also explore other languages like Python and PowerShell. I am always exploring new tools and learning. My background is in International Relations, which means I also speak the language of the business side: I validate rules with teams, translate needs into workflows, and make sure the automation actually solves the real problem.
+Tech professional and automation developer. I build backend and frontend automated flows, internal tools, data dashboards, tools, websites and engines, mostly with JavaScript, Google Apps Script, SQL and APIs, plus agentic flow orchestrations with external orchestrators. I develop automations from scratch, with backends and scripts, and I am always exploring new tools and languages like Python and PowerShell. Background in International Relations, so I also speak the language of the business side.
 
 ```javascript
 const mariana = {
